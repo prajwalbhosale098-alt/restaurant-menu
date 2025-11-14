@@ -1,0 +1,106 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #fff8f0, #fdebd3);
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+h1 {
+  color: #c0392b;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #c0392b;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.tab-btn:hover {
+  background: #e74c3c;
+}
+
+.tab-btn.active {
+  background: #27ae60;
+}
+
+.menu-section {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 100%;
+  max-width: 700px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  border-bottom: 2px solid #c0392b;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  color: #c0392b;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px dashed #ddd;
+  padding: 10px 0;
+  transition: background-color 0.2s;
+}
+
+.item:hover {
+  background-color: #fef2e0;
+  border-radius: 10px;
+}
+
+.item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.details {
+  flex: 1;
+  margin-left: 10px;
+  font-weight: 500;
+}
+
+.price {
+  color: #27ae60;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9em;
+  color: #666;
+}
+
+@media (max-width: 700px) {
+  .menu-section {
+    width: 95%;
+  }
+}

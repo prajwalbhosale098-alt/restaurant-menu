@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Punjabi Darbar Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🍴 PUNJABI DARBAR 🍴</h1>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-lang="English">English</button>
+    <button class="tab-btn" data-lang="Hindi">हिन्दी</button>
+    <button class="tab-btn" data-lang="Marathi">मराठी</button>
+</div>
+
+
+  <div id="menu-container"></div>
+
+  <footer>
+    <p>© 2025 Punjabi Darbar | Scan the QR code to view this menu online</p>
+  </footer>
+
+  
+  <script src="script.js"></script>
+  
+  <div id="google_translate_element"></div>
+
+<script>
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement(
+    {
+      pageLanguage: 'en',
+      includedLanguages: 'hi,mr,gu,ta,te,kn,fr,de,es,ja,bn,ar',
+    },
+    'google_translate_element'
+  );
+}
+</script>
+
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
